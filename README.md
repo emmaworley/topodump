@@ -3,13 +3,13 @@ Convert tpq files to GeoTIFF format
 
 ## Installing
 ```
-cargo install --git https://github.com/connorworley/topodump
+cargo install --git https://github.com/emmaworley/topodump
 ```
 
 ## Usage
 ```
 topodump 1.0.0
-Connor Worley <connorbworley@gmail.com>
+Emma Worley <emma@emma.gg>
 Convert tpq files to GeoTIFF format
 
 USAGE:
